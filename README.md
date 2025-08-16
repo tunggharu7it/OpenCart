@@ -88,18 +88,3 @@ QA-OpenCart-Portfolio/
 
 ---
 
-## 👨‍💼 About the Author
-
-**Theo Nugraha**  
-Aspiring QA Engineer with a passion for detail, structured thinking, and ensuring quality in every part of a product.  
-Available for Entry Level or Junior QA opportunities.  
-[LinkedIn profile here](https://www.linkedin.com/in/nugrahatheo/)
-
----
-
-## 📬 Contact
-
-Have questions about this project or want to collaborate?
-
-📧 Email: nugrahatheo.qa@gmail.com  
-🌐 GitHub: [github.com/nugrahatheo-qa](https://github.com/nugrahatheo-qa)  
